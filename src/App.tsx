@@ -4,9 +4,9 @@ import { useEffect, useState } from "react";
 import type Dog from "./interfaces/Dog.ts";
 
 const ParentDiv=styled.div`
-  display: flex;
-  justify-content: center; /* Centers horizontally */
-  align-items: center;    /* Centers vertically */
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;    /* Centers vertically */
 `;
 
 export default function App() {
